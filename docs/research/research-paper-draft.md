@@ -1,9 +1,9 @@
 # TalentDesk: An AI-Assisted Recruitment and Privacy-Conscious Online Assessment Platform
 
-**Author:** [Your name]  
-**Department / Institution:** [Department and institution]  
-**Course / Supervisor:** [Course or supervisor]  
-**Date:** [Submission date]
+**Author:** Ragini Roy,Anand Tiwari, Pranshu Chauhan 
+**Department / Institution:** SCAT (Galgotias University) 
+**Course / Supervisor:** Mrs Monika Jain 
+**Date:** Dec 2026
 
 > **Draft note:** This paper describes the current software implementation. Replace bracketed fields with your details. The project does not include a labeled recruitment dataset or a completed benchmark study, so do not present invented accuracy, fairness, latency, or usability measurements as experimental results.
 
